@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Vaishnavi | UX/UI Portfolio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+<link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<link rel="stylesheet" href="css/animate.css">
+<link rel="stylesheet" href="css/owl.carousel.min.css">
+<link rel="stylesheet" href="css/owl.theme.default.min.css">
+<link rel="stylesheet" href="css/flaticon.css">
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+body {
+  padding-top: 80px;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* Navbar hover */
+.nav-link {
+  transition: 0.3s;
+}
+.nav-link:hover {
+  color: #ff6b00 !important;
+}
+a:hover {
+  color: #ff6b00;
+}
+
+/* Skills */
+.skill-box {
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.skill-box:hover {
+  background: rgba(0,0,0,0.05);
+  transform: translateY(-5px);
+}
+
+/* Section background */
+#projects-section {
+  background: #f8f9fa;
+}
+
+/* Project Card */
+.project-item {
+  position: relative;
+  overflow: hidden;
+  padding: 30px;
+  border-radius: 15px;
+  background: transparent;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  height: 100%;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.project-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+}
+
+/* Background image */
+.project-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.1);
+  z-index: 1;
+}
+
+/* Per-image brightness control */
+.dark-bg {
+  filter: blur(10px) brightness(0.7);
+}
+
+.light-bg {
+  filter: blur(10px) brightness(0.35);
+}
+
+/* Overlay */
+.project-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.2)
+  );
+  z-index: 2;
+}
+
+/* Content */
+.project-content {
+  position: relative;
+  z-index: 3;
+  color: #fff;
+  backdrop-filter: blur(4px);
+  padding: 12px;
+  border-radius: 10px;
+}
+
+/* Text */
+.project-item h4 {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.project-item p {
+  font-size: 15px;
+  color: #eee;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.project-item strong {
+  color: #fff;
+}
+
+/* Button */
+.btn-primary {
+  background: #ff6b00;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #ff7f1a;
+}
+
+/* Hover effect */
+.project-item:hover .project-bg {
+  transform: scale(1.2);
+  transition: 0.5s;
+}
+
+/* Spacing */
+.row .project-item {
+  margin-bottom: 25px;
+}
+
+/* Scroll animation */
+.ftco-section {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s ease;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark fixed-top">
+<div class="container">
+
+<a class="navbar-brand" href="#home-section">Vaishnavi<span> D P</span></a>
+
+<ul class="navbar-nav ml-auto">
+<li class="nav-item"><a href="#home-section" class="nav-link">Home</a></li>
+<li class="nav-item"><a href="#about-section" class="nav-link">About</a></li>
+<li class="nav-item"><a href="#skills-section" class="nav-link">Skills</a></li>
+<li class="nav-item"><a href="#projects-section" class="nav-link">Projects</a></li>
+<li class="nav-item"><a href="#contact-section" class="nav-link">Contact</a></li>
+</ul>
+
+</div>
+</nav>
+
+<!-- HERO -->
+<section id="home-section" class="hero">
+<div class="container" style="padding-top:120px; padding-bottom:120px;">
+<div class="row justify-content-center text-center">
+<div class="col-md-8">
+
+<h1 style="font-size:48px; font-weight:700;">
+Hi, I'm <span style="color:#ff6b00;">Vaishnavi</span>
+</h1>
+
+<p style="margin-top:20px; font-size:18px;">
+UX/UI Designer passionate about solving real user problems through intuitive design.
+</p>
+<p style="margin-top:10px; font-size:16px; color:#555;">
+Available for UI/UX Internship Opportunities
+</p>
+<a href="#projects-section" class="btn btn-primary mt-3">
+View My Work
+</a>
+<div style="margin-top:15px;">
+  <a href="https://www.linkedin.com/in/vaishnavi-d-p-8b2005330/" target="_blank">
+    <i class="fa fa-linkedin"></i> LinkedIn
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.behance.net/vaishnavidp1" target="_blank">
+    <i class="fa fa-behance"></i> Behance
+  </a>
+</div>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="ftco-section" id="about-section">
+<div class="container text-center">
+
+<h2>About Me</h2>
+
+<p class="mt-4">
+I am a UX/UI design student passionate about improving user experiences.
+I enjoy understanding user behavior and designing simple interfaces using Figma.
+</p>
+
+<ul style="list-style:none; padding:0;">
+<li><strong>Name:</strong> Vaishnavi DP</li>
+<li><strong>Email:</strong> vaishnavidp29@gmail.com</li>
+<li><strong>Role:</strong> UX/UI Designer</li>
+</ul>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section class="ftco-section bg-light" id="skills-section">
+<div class="container">
+
+<div class="row justify-content-center">
+<div class="col-md-12 text-center">
+<h2>My UX Skills</h2>
+<p>Skills I use to design user-friendly experiences</p>
+</div>
+</div>
+
+<div class="row text-center mt-5">
+<div class="col-md-4 skill-box"><h4>User Research</h4></div>
+<div class="col-md-4 skill-box"><h4>Wireframing</h4></div>
+<div class="col-md-4 skill-box"><h4>Prototyping</h4></div>
+<div class="col-md-4 skill-box"><h4>Usability Testing</h4></div>
+<div class="col-md-4 skill-box"><h4>Figma</h4></div>
+<div class="col-md-4 skill-box"><h4>UI Design</h4></div>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section class="ftco-section" id="projects-section">
+<div class="container">
+
+<div class="row justify-content-center">
+<div class="col-md-12 text-center">
+<h2>My UI/UX Projects</h2>
+<p class="text-center mt-3">
+Selected projects demonstrating my UX process, problem-solving, and interface design skills.
+</p>
+</div>
+</div>
+
+<div class="row mt-5 text-center">
+
+<!-- Instagram -->
+
+<div class="col-md-6">
+  <div class="project-item">
+
+    <!-- Image -->
+    <div class="project-bg dark-bg" style="background-image: url('images/instagram-cover.png');"></div>
+    <!-- Content -->
+    <div class="project-content">
+      <h4>📱 Instagram UX Redesign</h4>
+
+      <p><strong>Problem:</strong> Users faced difficulty managing conversations due to cluttered messaging interface.</p>
+
+      <p><strong>Solution:</strong> Redesigned message hierarchy and prioritization to simplify navigation.</p>
+
+      <p><strong>Impact:</strong> Improved clarity and reduced cognitive load for users.</p>
+
+      <a href="https://www.figma.com/proto/QtHj6gMM0mi46gb37oYA9S" target="_blank" class="btn btn-primary btn-sm">
+        View Case Study
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<!-- Amazon -->
+
+<div class="col-md-6">
+  <div class="project-item">
+
+    <!-- Blurred Background Image -->
+    <div class="project-bg light-bg" style="background-image: url('images/amazon-ui.png');"></div>
+
+    <!-- Content -->
+    <div class="project-content">
+      <h4>🛒 Amazon Navigation UX Redesign</h4>
+
+      <p><strong>Problem:</strong> Users struggled to access frequently used features quickly.</p>
+
+      <p><strong>Solution:</strong> Reorganized bottom navigation based on high-frequency user actions.</p>
+
+      <p><strong>Impact:</strong> Enhanced usability and faster task completion.</p>
+
+      <a href="https://www.figma.com/proto/wqEt2FJgAvwUhDsgPeoiQs/Amazon-Navigation-%E2%80%93-Final-UI"
+         target="_blank"
+         class="btn btn-primary btn-sm">
+        View Case Study
+      </a>
+    </div>
+
+  </div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="ftco-section bg-light" id="contact-section">
+<div class="container text-center">
+<h2>Contact</h2>
+<p>If you'd like to collaborate, feel free to reach out.</p>
+<p><strong>Email:</strong> vaishnavidp29@gmail.com</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/vaishnavi-d-p-8b2005330/" target="_blank">
+    <i class="fa fa-linkedin"></i> LinkedIn
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.behance.net/vaishnavidp1" target="_blank">
+    <i class="fa fa-behance"></i> Behance
+  </a>
+</p>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center p-4">
+<p>© 2026 Vaishnavi DP | UX/UI Portfolio</p>
+</footer>
+
+<script src="js/jquery.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<!-- Scroll animation -->
+<script>
+const sections = document.querySelectorAll('.ftco-section');
+
+window.addEventListener('scroll', () => {
+  sections.forEach(sec => {
+    const top = sec.getBoundingClientRect().top;
+    if (top < window.innerHeight * 0.85) {
+      sec.style.opacity = 1;
+      sec.style.transform = "translateY(0)";
+    }
+  });
+});
+</script>
+
+</body>
+</html>
