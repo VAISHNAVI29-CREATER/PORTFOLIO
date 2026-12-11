@@ -1,380 +1,3064 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<title>Vaishnavi | UX/UI Portfolio</title>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Vaishnavi | UX/UI Portfolio</title>
 
-<link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
-<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<link rel="stylesheet" href="css/animate.css">
-<link rel="stylesheet" href="css/owl.carousel.min.css">
-<link rel="stylesheet" href="css/owl.theme.default.min.css">
-<link rel="stylesheet" href="css/flaticon.css">
-<link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
 
-<style>
-body {
-  padding-top: 80px;
-}
+    <!-- Bootstrap CSS - Added to fix layout and navbar styling -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- Existing CSS files -->
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/style.css">
+
+   <style>
+/* =========================================
+   1. GLOBAL STYLES
+========================================= */
+
 html {
-  scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
-/* Navbar hover */
-.nav-link {
-  transition: 0.3s;
+body {
+    padding-top: 80px;
+    font-family: 'Poppins', sans-serif;
 }
-.nav-link:hover {
-  color: #ff6b00 !important;
+
+a {
+    transition: all 0.3s ease;
 }
+
 a:hover {
-  color: #ff6b00;
+    color: #F36B2A;
+    text-decoration: none;
 }
 
-/* Skills */
+/* =========================================
+   2. NAVIGATION BAR
+========================================= */
+
+.ftco_navbar {
+    background: #20252C !important;
+    padding: 16px 0 !important;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.ftco_navbar .navbar-brand {
+    color: #FFFFFF !important;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.ftco_navbar .navbar-nav .nav-link {
+    color: #F5F3EF !important;
+    opacity: 1 !important;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    padding: 10px 15px !important;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.ftco_navbar .navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 15px;
+    right: 15px;
+    bottom: 3px;
+    height: 2px;
+    background: #F36B2A;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.ftco_navbar .navbar-nav .nav-link:hover {
+    color: #F36B2A !important;
+}
+
+.ftco_navbar .navbar-nav .nav-link:hover::after {
+    transform: scaleX(1);
+}
+
+.ftco_navbar .navbar-nav .nav-link:focus-visible {
+    outline: 2px solid #F36B2A;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   3. HERO SECTION
+========================================= */
+
+.hero {
+    position: relative;
+    background: #F7F5F1;
+    color: #20252C;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-container {
+    padding-top: 85px;
+    padding-bottom: 95px;
+}
+
+.hero-left {
+    padding-right: 45px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #77746D;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 28px;
+}
+
+.hero-label-line {
+    width: 30px;
+    height: 2px;
+    background: #F36B2A;
+}
+
+.hero-heading {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(46px, 4.8vw, 64px);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -2.5px;
+    color: #20252C;
+    margin-bottom: 25px;
+}
+
+.hero-heading span {
+    color: #F36B2A;
+}
+
+.hero-description {
+    max-width: 450px;
+    color: #77746D;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 22px;
+}
+
+.hero-status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #555A55;
+    font-size: 12px;
+    margin-bottom: 30px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #5C9B70;
+    box-shadow: 0 0 0 4px rgba(92, 155, 112, 0.12);
+}
+
+/* Hero Buttons */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 13px;
+}
+
+.hero-primary-btn,
+.hero-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 14px 23px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: all 0.3s ease;
+}
+
+.hero-primary-btn {
+    background: #F36B2A;
+    color: #FFFFFF !important;
+}
+
+.hero-primary-btn:hover {
+    background: #20252C;
+    color: #FFFFFF !important;
+    transform: translateY(-3px);
+}
+
+.hero-outline-btn {
+    border: 1px solid #C9C5BB;
+    color: #20252C !important;
+    background: transparent;
+}
+
+.hero-outline-btn:hover {
+    border-color: #F36B2A;
+    color: #F36B2A !important;
+    transform: translateY(-3px);
+}
+
+/* Social Links */
+
+.hero-socials {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 26px;
+    margin-top: 38px;
+}
+
+.hero-socials a {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    color: #555A55;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.hero-socials a:hover {
+    color: #F36B2A;
+    transform: translateY(-2px);
+}
+
+/* Hero Index */
+
+.hero-index {
+    position: absolute;
+    bottom: 20px;
+    left: 35px;
+    color: #A39E93;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+/* =========================================
+   4. HERO DESIGN ARTBOARD
+========================================= */
+
+.hero-right {
+    position: relative;
+    padding: 25px 30px;
+}
+
+.design-artboard {
+    position: relative;
+    max-width: 490px;
+    margin: auto;
+    min-height: 390px;
+    padding: 22px;
+    background: #E9E5DC;
+    border: 1px solid #DDD7CB;
+    box-shadow: 20px 20px 0 rgba(32, 37, 44, 0.06);
+}
+
+.artboard-top,
+.artboard-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #77746D;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+}
+
+.artboard-main {
+    position: relative;
+    height: 285px;
+    margin-top: 15px;
+    background: #F7F5F1;
+    overflow: hidden;
+}
+
+.artboard-circle {
+    position: absolute;
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background: #F36B2A;
+    opacity: 0.95;
+    top: 28px;
+    right: 38px;
+}
+
+.artboard-caption {
+    position: absolute;
+    left: 24px;
+    top: 35px;
+    display: flex;
+    flex-direction: column;
+    z-index: 2;
+    font-size: 28px;
+    line-height: 1.25;
+    font-weight: 700;
+    color: #20252C;
+    letter-spacing: -1px;
+}
+
+.artboard-card {
+    position: absolute;
+    z-index: 3;
+    right: 32px;
+    bottom: 20px;
+    width: 175px;
+    height: 145px;
+    background: #FFFFFF;
+    padding: 10px;
+    box-shadow: 0 12px 30px rgba(32, 37, 44, 0.15);
+    transform: rotate(-5deg);
+}
+
+.mini-card-top {
+    display: flex;
+    gap: 4px;
+    padding-bottom: 9px;
+    border-bottom: 1px solid #EEEEEE;
+}
+
+.mini-card-top span {
+    height: 5px;
+    width: 5px;
+    background: #F36B2A;
+    border-radius: 50%;
+}
+
+.mini-card-content {
+    padding: 10px 4px;
+}
+
+.mini-line {
+    height: 5px;
+    background: #D9D5C9;
+    margin-bottom: 7px;
+    border-radius: 4px;
+}
+
+.mini-line.long {
+    width: 85%;
+}
+
+.mini-line.medium {
+    width: 60%;
+}
+
+.mini-line.short {
+    width: 45%;
+}
+
+.mini-image {
+    width: 100%;
+    height: 43px;
+    background: #E9E5DC;
+    margin: 8px 0;
+}
+
+.artboard-sticker {
+    position: absolute;
+    z-index: 4;
+    left: 20px;
+    bottom: 24px;
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    background: #20252C;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transform: rotate(-10deg);
+}
+
+.artboard-sticker span {
+    color: #F36B2A;
+    font-size: 25px;
+}
+
+.artboard-sticker small {
+    font-size: 8px;
+    line-height: 1.5;
+    letter-spacing: 1px;
+}
+
+.artboard-bottom {
+    margin-top: 15px;
+    font-size: 8px;
+}
+
+.floating-note {
+    position: absolute;
+    right: -5px;
+    bottom: 4px;
+    background: #FFFFFF;
+    padding: 11px 14px;
+    box-shadow: 0 8px 25px rgba(32, 37, 44, 0.09);
+    color: #555A55;
+    font-size: 9px;
+    font-weight: 500;
+}
+
+.floating-note span {
+    color: #F36B2A;
+    margin-right: 7px;
+    font-size: 15px;
+}
+
+/* =========================================
+   5. ABOUT SECTION
+========================================= */
+
+#about-section {
+    padding-top: 110px;
+    padding-bottom: 100px;
+    background: #FFFFFF;
+}
+
+#about-section h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: #20252C;
+    margin-bottom: 25px;
+}
+
+#about-section p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    color: #77746D;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   6. SKILLS SECTION
+========================================= */
+
 .skill-box {
-  padding: 20px;
-  border-radius: 10px;
-  transition: 0.3s;
+    padding: 20px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
 }
+
 .skill-box:hover {
-  background: rgba(0,0,0,0.05);
-  transform: translateY(-5px);
+    background: rgba(0, 0, 0, 0.05);
+    transform: translateY(-5px);
 }
 
-/* Section background */
+/* =========================================
+   7. PROJECTS SECTION
+========================================= */
+
 #projects-section {
-  background: #f8f9fa;
+    background: #F8F9FA;
 }
 
-/* Project Card */
 .project-item {
-  position: relative;
-  overflow: hidden;
-  padding: 30px;
-  border-radius: 15px;
-  background: transparent;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-  transition: all 0.3s ease;
-  height: 100%;
-  border: 1px solid rgba(255,255,255,0.1);
+    position: relative;
+    overflow: hidden;
+    padding: 30px;
+    border-radius: 15px;
+    background: transparent;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    height: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .project-item:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
 }
 
-/* Background image */
 .project-bg {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-size: cover;
-  background-position: center;
-  transform: scale(1.1);
-  z-index: 1;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.1);
+    z-index: 1;
 }
 
-/* Per-image brightness control */
 .dark-bg {
-  filter: blur(10px) brightness(0.7);
+    filter: blur(10px) brightness(0.7);
 }
 
 .light-bg {
-  filter: blur(10px) brightness(0.35);
+    filter: blur(10px) brightness(0.35);
 }
 
-/* Overlay */
 .project-item::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    to top,
-    rgba(0,0,0,0.6),
-    rgba(0,0,0,0.2)
-  );
-  z-index: 2;
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0.2)
+    );
+    z-index: 2;
 }
 
-/* Content */
 .project-content {
-  position: relative;
-  z-index: 3;
-  color: #fff;
-  backdrop-filter: blur(4px);
-  padding: 12px;
-  border-radius: 10px;
+    position: relative;
+    z-index: 3;
+    color: #FFFFFF;
+    backdrop-filter: blur(4px);
+    padding: 12px;
+    border-radius: 10px;
 }
 
-/* Text */
 .project-item h4 {
-  font-weight: 600;
-  margin-bottom: 15px;
-  color: #fff;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #FFFFFF;
 }
 
 .project-item p {
-  font-size: 15px;
-  color: #eee;
-  margin-bottom: 12px;
-  line-height: 1.5;
+    font-size: 15px;
+    color: #EEEEEE;
+    margin-bottom: 12px;
+    line-height: 1.5;
 }
 
 .project-item strong {
-  color: #fff;
+    color: #FFFFFF;
 }
 
-/* Button */
+.project-item:hover .project-bg {
+    transform: scale(1.2);
+    transition: 0.5s;
+}
+
+.row .project-item {
+    margin-bottom: 25px;
+}
+
+/* Project Buttons */
+
 .btn-primary {
-  background: #ff6b00;
-  color: #fff;
-  border: none;
-  border-radius: 25px;
-  padding: 10px 20px;
-  font-weight: 500;
-  transition: 0.3s;
+    background: #F36B2A;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: 0.3s;
 }
 
 .btn-primary:hover {
-  background: #ff7f1a;
+    background: #FF7F1A;
+    color: #FFFFFF;
 }
 
-/* Hover effect */
-.project-item:hover .project-bg {
-  transform: scale(1.2);
-  transition: 0.5s;
+/* =========================================
+   8. CONTACT SECTION
+========================================= */
+
+#contact-section {
+    background: #F7F5F1;
+    padding-top: 90px;
+    padding-bottom: 90px;
 }
 
-/* Spacing */
-.row .project-item {
-  margin-bottom: 25px;
+#contact-section h2 {
+    color: #20252C;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
 }
 
-/* Scroll animation */
+#contact-section p {
+    color: #77746D;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+#contact-section a {
+    color: #555A55;
+    font-weight: 500;
+}
+
+#contact-section a:hover {
+    color: #F36B2A;
+}
+
+/* =========================================
+   9. FOOTER
+========================================= */
+
+footer {
+    background: #20252C;
+    color: #D9D5C9;
+    font-size: 13px;
+}
+
+footer p {
+    margin-bottom: 0;
+}
+
+/* =========================================
+   10. SCROLL ANIMATION
+========================================= */
+
 .ftco-section {
-  opacity: 0;
-  transform: translateY(40px);
-  transition: 0.8s ease;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
 }
+
+/* =========================================
+   11. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 991px) {
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-left {
+        padding-right: 15px;
+    }
+
+    .hero-right {
+        margin-top: 55px;
+    }
+
+    .ftco_navbar .navbar-nav .nav-link {
+        padding: 12px 5px !important;
+    }
+
+    .ftco_navbar .navbar-nav .nav-link::after {
+        left: 5px;
+        right: auto;
+        width: 35px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    /* Hero */
+    .hero-container {
+        padding-top: 65px;
+        padding-bottom: 75px;
+    }
+
+    .hero-heading {
+        font-size: 45px;
+        letter-spacing: -1.8px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-right {
+        padding: 15px 10px;
+    }
+
+    .hero-label {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .hero-status {
+        font-size: 11px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .hero-primary-btn,
+    .hero-outline-btn {
+        padding: 12px 17px;
+        font-size: 12px;
+    }
+
+    .hero-socials {
+        gap: 18px;
+        margin-top: 28px;
+    }
+
+    .hero-socials a {
+        font-size: 13px;
+    }
+
+    .hero-index {
+        display: none;
+    }
+
+    /* Artboard */
+    .design-artboard {
+        min-height: 350px;
+        padding: 15px;
+    }
+
+    .artboard-main {
+        height: 250px;
+    }
+
+    .artboard-circle {
+        width: 190px;
+        height: 190px;
+    }
+
+    .artboard-caption {
+        font-size: 23px;
+    }
+
+    .floating-note {
+        right: -2px;
+        bottom: -12px;
+    }
+
+    /* About */
+    #about-section {
+        padding-top: 75px;
+        padding-bottom: 70px;
+    }
+
+    #about-section h2 {
+        font-size: 29px;
+    }
+
+    /* Contact */
+    #contact-section h2 {
+        font-size: 29px;
+    }
+
+}
+/* Availability message */
+.hero-status {
+    font-size: 14px;
+    font-weight: 500;
+    color: #454B46;
+    gap: 11px;
+    margin-bottom: 30px;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+}
+
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.about-section {
+    background: #FFFFFF;
+    padding: 110px 0 115px;
+}
+
+.about-heading {
+    margin-bottom: 65px;
+}
+
+.section-eyebrow {
+    display: inline-block;
+    color: #F36B2A;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.about-heading h2 {
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    color: #20252C;
+    margin-bottom: 12px;
+}
+
+.about-heading h2 span {
+    color: #F36B2A;
+}
+
+.about-heading > p {
+    color: #77746D;
+    font-size: 14px;
+}
+
+/* ABOUT VISUAL */
+
+.about-visual {
+    position: relative;
+    padding: 20px;
+    background: #E9E5DC;
+    border: 1px solid #DDD7CB;
+    box-shadow: 14px 14px 0 rgba(32, 37, 44, 0.06);
+    max-width: 430px;
+    margin: 0 auto;
+}
+
+.about-visual-top,
+.about-visual-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #77746D;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.about-visual-main {
+    position: relative;
+    height: 330px;
+    margin: 17px 0;
+    background: #F7F5F1;
+    overflow: hidden;
+}
+
+.about-orbit {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid #D9D5C9;
+}
+
+.orbit-one {
+    width: 250px;
+    height: 250px;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.orbit-two {
+    width: 185px;
+    height: 185px;
+    top: 72px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-color: #F36B2A;
+}
+
+.about-center-shape {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 120px;
+    height: 120px;
+    background: #F36B2A;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 15px 35px rgba(243, 107, 42, 0.2);
+}
+
+.about-center-shape span {
+    color: #FFFFFF;
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -3px;
+}
+
+.about-floating-label {
+    position: absolute;
+    background: #20252C;
+    color: #FFFFFF;
+    padding: 12px 16px;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.3px;
+    box-shadow: 0 8px 20px rgba(32, 37, 44, 0.12);
+}
+
+.label-top {
+    top: 35px;
+    left: 20px;
+}
+
+.label-bottom {
+    bottom: 32px;
+    right: 15px;
+    background: #FFFFFF;
+    color: #20252C;
+}
+
+.about-visual-bottom {
+    font-size: 8px;
+}
+
+/* ABOUT TEXT */
+
+.about-text {
+    padding-left: 45px;
+}
+
+.about-small-heading {
+    color: #F36B2A;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+}
+
+.about-text h3 {
+    margin-top: 18px;
+    margin-bottom: 23px;
+    color: #20252C;
+    font-size: 34px;
+    line-height: 1.35;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.about-text h3 span {
+    color: #F36B2A;
+}
+
+.about-text > p {
+    color: #77746D;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+/* DETAILS */
+
+.about-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 32px;
+    padding-top: 25px;
+    border-top: 1px solid #E9E5DC;
+}
+
+.about-detail-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.detail-number {
+    color: #F36B2A;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.about-detail-item h5 {
+    color: #20252C;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.about-detail-item p {
+    color: #77746D;
+    font-size: 11px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* PROJECT LINK */
+
+.about-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+    color: #20252C;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid #F36B2A;
+    padding-bottom: 7px;
+}
+
+.about-link span {
+    color: #F36B2A;
+    font-size: 17px;
+}
+
+.about-link:hover {
+    color: #F36B2A;
+}
+
+/* ABOUT RESPONSIVE */
+
+@media (max-width: 991px) {
+    .about-text {
+        padding-left: 15px;
+        margin-top: 65px;
+    }
+
+    .about-visual {
+        max-width: 480px;
+    }
+}
+
+@media (max-width: 576px) {
+    .about-section {
+        padding: 75px 0;
+    }
+
+    .about-heading {
+        margin-bottom: 40px;
+    }
+
+    .about-heading h2 {
+        font-size: 33px;
+    }
+
+    .about-visual-main {
+        height: 270px;
+    }
+
+    .about-orbit.orbit-one {
+        width: 215px;
+        height: 215px;
+    }
+
+    .about-orbit.orbit-two {
+        width: 160px;
+        height: 160px;
+    }
+
+    .about-center-shape {
+        width: 100px;
+        height: 100px;
+    }
+
+    .about-center-shape span {
+        font-size: 40px;
+    }
+
+    .about-text {
+        margin-top: 50px;
+        padding-left: 5px;
+    }
+
+    .about-text h3 {
+        font-size: 28px;
+    }
+
+    .about-details {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+}
+
+/* =========================================
+   ABOUT SECTION - FINAL REFINEMENTS
+========================================= */
+
+#about-section {
+    padding: 55px 0 65px;
+    scroll-margin-top: 90px;
+}
+
+/* Section heading */
+
+#about-section .about-heading {
+    margin-bottom: 35px;
+    text-align: left;
+}
+
+#about-section .section-eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+#about-section .about-heading h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -1.8px;
+    color: #20252C;
+    margin-bottom: 10px;
+}
+
+#about-section .about-heading > p {
+    font-size: 14px;
+    color: #77746D;
+    margin: 0;
+}
+
+/* Two-column layout */
+
+#about-section .about-content {
+    align-items: center;
+}
+
+#about-section .about-visual {
+    max-width: 390px;
+    padding: 17px;
+    box-shadow: 12px 12px 0 rgba(32, 37, 44, 0.06);
+}
+
+#about-section .about-visual-main {
+    height: 265px;
+    margin: 13px 0;
+}
+
+/* Abstract illustration */
+
+#about-section .orbit-one {
+    width: 210px;
+    height: 210px;
+    top: 27px;
+}
+
+#about-section .orbit-two {
+    width: 160px;
+    height: 160px;
+    top: 52px;
+}
+
+#about-section .about-center-shape {
+    width: 105px;
+    height: 105px;
+}
+
+#about-section .about-center-shape span {
+    font-size: 43px;
+}
+
+/* Introduction typography */
+
+#about-section .about-text {
+    padding-left: 35px;
+}
+
+#about-section .about-text h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -1.2px;
+    color: #20252C;
+    margin-top: 13px;
+    margin-bottom: 19px;
+}
+
+#about-section .about-text h3 span {
+    color: #F36B2A;
+}
+
+#about-section .about-text > p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #77746D;
+    margin-bottom: 13px;
+}
+
+/* Details */
+
+#about-section .about-details {
+    margin-top: 22px;
+    padding-top: 20px;
+    gap: 15px;
+}
+
+#about-section .about-detail-item h5 {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#about-section .about-detail-item p {
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+#about-section .about-link {
+    margin-top: 22px;
+    font-size: 13px;
+}
+
+/* Tablet and mobile */
+
+@media (max-width: 991px) {
+    #about-section {
+        padding: 65px 0;
+    }
+
+    #about-section .about-text {
+        padding-left: 15px;
+        margin-top: 35px;
+    }
+
+    #about-section .about-visual {
+        max-width: 450px;
+    }
+}
+
+@media (max-width: 576px) {
+    #about-section {
+        padding: 55px 0;
+    }
+
+    #about-section .about-heading h2 {
+        font-size: 34px;
+    }
+
+    #about-section .about-text h3 {
+        font-size: 28px;
+    }
+
+    #about-section .about-visual-main {
+        height: 245px;
+    }
+
+    #about-section .about-details {
+        grid-template-columns: 1fr;
+    }
+}
+#about-section .about-text > p {
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+#about-section .about-detail-item p {
+    line-height: 1.8;
+}
+
+/* =========================================
+   SKILLS — VISUAL SHOWCASE
+========================================= */
+
+#skills-section {
+    background: #F7F5F1;
+    padding: 75px 0 80px;
+    scroll-margin-top: 90px;
+}
+
+.skills-heading {
+    margin-bottom: 38px;
+}
+
+.skills-heading .section-eyebrow {
+    color: #F36B2A;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.skills-heading h2 {
+    font-family: 'Poppins', sans-serif;
+    color: #20252C;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -1.8px;
+    margin: 12px 0;
+}
+
+.skills-heading h2 span {
+    color: #F36B2A;
+}
+
+.skills-heading p {
+    color: #77746D;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.skills-grid {
+    row-gap: 20px;
+}
+
+.design-skill-card {
+    height: 100%;
+    padding: 18px;
+    background: #FFFFFF;
+    border: 1px solid #E9E5DC;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.design-skill-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(32, 37, 44, 0.07);
+}
+
+.skill-visual {
+    position: relative;
+    height: 175px;
+    margin-bottom: 22px;
+    background: #F2EFE8;
+    overflow: hidden;
+}
+
+/* UX VISUAL */
+
+.ux-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+
+.ux-node {
+    padding: 11px 9px;
+    background: #FFFFFF;
+    border: 1px solid #DED8CC;
+    color: #20252C;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    z-index: 1;
+}
+
+.node-two {
+    background: #20252C;
+    color: #FFFFFF;
+    border-color: #20252C;
+}
+
+.node-three {
+    color: #F36B2A;
+}
+
+.ux-connector {
+    width: 14px;
+    height: 2px;
+    background: #F36B2A;
+}
+
+/* UI VISUAL */
+
+.ui-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ui-window {
+    width: 190px;
+    background: #FFFFFF;
+    box-shadow: 0 10px 25px rgba(32, 37, 44, 0.09);
+    transform: rotate(-3deg);
+}
+
+.ui-window-bar {
+    height: 22px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 0 9px;
+    border-bottom: 1px solid #EEEAE2;
+}
+
+.ui-window-bar span {
+    width: 5px;
+    height: 5px;
+    background: #F36B2A;
+    border-radius: 50%;
+}
+
+.ui-window-content {
+    padding: 15px;
+}
+
+.ui-heading-line {
+    width: 75%;
+    height: 8px;
+    background: #20252C;
+    margin-bottom: 9px;
+}
+
+.ui-text-line {
+    width: 90%;
+    height: 4px;
+    background: #D9D5C9;
+    margin-bottom: 15px;
+}
+
+.ui-colour-row {
+    display: flex;
+    gap: 7px;
+    margin-bottom: 13px;
+}
+
+.ui-colour-row span {
+    width: 27px;
+    height: 27px;
+    background: #F36B2A;
+}
+
+.ui-colour-row span:nth-child(2) {
+    background: #20252C;
+}
+
+.ui-colour-row span:nth-child(3) {
+    background: #D9D5C9;
+}
+
+.ui-colour-row span:nth-child(4) {
+    background: #F7F5F1;
+    border: 1px solid #DDD7CB;
+}
+
+.ui-button-shape {
+    width: 55px;
+    height: 12px;
+    background: #F36B2A;
+}
+
+/* PROTOTYPE VISUAL */
+
+.prototype-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.prototype-screen {
+    position: absolute;
+    width: 105px;
+    height: 130px;
+    background: #FFFFFF;
+    border: 1px solid #DDD7CB;
+    padding: 10px;
+}
+
+.screen-back {
+    transform: translate(-28px, -7px) rotate(-9deg);
+    background: #E9E5DC;
+}
+
+.screen-back div {
+    height: 8px;
+    margin-bottom: 10px;
+    background: #D9D5C9;
+}
+
+.screen-front {
+    transform: translate(22px, 7px) rotate(5deg);
+    box-shadow: 0 10px 20px rgba(32, 37, 44, 0.12);
+}
+
+.prototype-top {
+    width: 100%;
+    height: 10px;
+    background: #20252C;
+    margin-bottom: 10px;
+}
+
+.prototype-block {
+    height: 37px;
+    background: #F36B2A;
+    margin-bottom: 9px;
+}
+
+.prototype-lines {
+    width: 80%;
+    height: 4px;
+    background: #D9D5C9;
+    box-shadow: 0 8px 0 #D9D5C9;
+}
+
+.prototype-action {
+    width: 40px;
+    height: 9px;
+    margin-top: 19px;
+    background: #20252C;
+}
+
+.prototype-arrow {
+    position: absolute;
+    right: 35px;
+    top: 25px;
+    color: #F36B2A;
+    font-size: 24px;
+}
+
+/* CARD TEXT */
+
+.skill-category {
+    color: #F36B2A;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.3px;
+}
+
+.design-skill-card h3 {
+    margin: 9px 0 8px;
+    color: #20252C;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.design-skill-card > p {
+    color: #77746D;
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* TOOLS FOOTER */
+
+.skills-footer {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #DDD7CB;
+}
+
+.skills-footer > span {
+    color: #77746D;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.4px;
+}
+
+.tool-names {
+    display: flex;
+    gap: 10px;
+}
+
+.tool-names span {
+    padding: 7px 15px;
+    background: #FFFFFF;
+    border: 1px solid #E9E5DC;
+    color: #20252C;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+    #skills-section {
+        padding: 65px 0;
+    }
+
+    .design-skill-card {
+        margin-bottom: 5px;
+    }
+}
+
+@media (max-width: 576px) {
+    #skills-section {
+        padding: 55px 0;
+    }
+
+    .skills-heading h2 {
+        font-size: 34px;
+    }
+
+    .skill-visual {
+        height: 165px;
+    }
+
+    .skills-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+.design-skill-card > p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.ux-node.node-two {
+    background: #F36B2A;
+    border-color: #F36B2A;
+}
+
+/* =========================================
+   PROJECTS SECTION
+========================================= */
+
+#projects-section {
+    background: #FFFFFF;
+    padding: 90px 0 100px;
+    scroll-margin-top: 90px;
+}
+
+/* SECTION HEADING */
+
+.projects-heading {
+    max-width: 650px;
+    margin-bottom: 55px;
+}
+
+.projects-heading .section-eyebrow {
+    color: #F36B2A;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.projects-heading h2 {
+    color: #20252C;
+    font-family: 'Poppins', sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -1.8px;
+    margin: 12px 0;
+}
+
+.projects-heading h2 span {
+    color: #F36B2A;
+}
+
+.projects-heading p {
+    color: #77746D;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* CATEGORY HEADING */
+
+.project-category-heading {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.project-category-heading > span {
+    color: #F36B2A;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.project-category-heading h3 {
+    color: #20252C;
+    font-size: 23px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.project-category-heading p {
+    color: #88847C;
+    font-size: 12px;
+    margin: 0 0 0 auto;
+}
+
+/* UI/UX PROJECT GRID */
+
+.uiux-projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.project-card {
+    background: #FFFFFF;
+    border: 1px solid #E9E5DC;
+    min-width: 0;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 35px rgba(32, 37, 44, 0.08);
+}
+
+.project-card-featured {
+    grid-column: 1 / -1;
+}
+
+/* PROJECT IMAGE */
+
+.project-image {
+    width: 100%;
+    height: 260px;
+    padding: 14px;
+    background: #F2EFE8;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.025);
+}
+
+/* KMRL IMAGE PAIR */
+
+.kmrl-project-images {
+    height: 320px;
+    gap: 18px;
+    padding: 22px;
+}
+
+.kmrl-project-images img {
+    width: 50%;
+    min-width: 0;
+    height: 100%;
+    object-fit: contain;
+    background: #FFFFFF;
+    padding: 5px;
+}
+
+/* PROJECT INFORMATION */
+
+.project-info {
+    padding: 22px 24px 25px;
+}
+
+.project-meta {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: #F36B2A;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.project-info h4 {
+    color: #20252C;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    max-width: 580px;
+    color: #77746D;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 17px;
+}
+
+/* PROJECT TAGS */
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-tags span {
+    padding: 7px 11px;
+    color: #555A55;
+    background: #F7F5F1;
+    border: 1px solid #E9E5DC;
+    font-size: 10px;
+}
+
+/* VISUAL DESIGN */
+
+.visual-design-heading {
+    margin-top: 75px;
+}
+
+.visual-design-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.visual-project {
+    min-width: 0;
+}
+
+.visual-project-image {
+    height: 300px;
+    padding: 15px;
+    background: #F7F5F1;
+    border: 1px solid #E9E5DC;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    transition: background 0.3s ease;
+}
+
+.visual-project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.visual-project:hover .visual-project-image {
+    background: #F0EDE6;
+}
+
+.visual-project:hover .visual-project-image img {
+    transform: scale(1.04);
+}
+
+.visual-project-info {
+    padding: 16px 2px;
+}
+
+.visual-project-info span {
+    color: #F36B2A;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+}
+
+.visual-project-info h4 {
+    color: #20252C;
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 7px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 767px) {
+
+    #projects-section {
+        padding: 65px 0;
+    }
+
+    .projects-heading h2 {
+        font-size: 34px;
+    }
+
+    .uiux-projects-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .project-card-featured {
+        grid-column: auto;
+    }
+
+    .project-category-heading p {
+        width: 100%;
+        margin-left: 25px;
+    }
+
+    .kmrl-project-images {
+        height: 230px;
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .project-image {
+        height: 220px;
+    }
+
+    .visual-design-heading {
+        margin-top: 55px;
+    }
+
+    .visual-design-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .visual-project-image {
+        height: 230px;
+        padding: 10px;
+    }
+
+    .project-info {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .visual-design-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .visual-project-image {
+        height: 300px;
+    }
+
+    .project-info h4 {
+        font-size: 18px;
+    }
+}
+
+/* ===== PROJECTS SECTION ===== */
+
+.projects-section {
+    background: #ffffff;
+    padding: 95px 0 100px;
+}
+
+.section-heading {
+    margin-bottom: 65px;
+}
+
+.section-eyebrow,
+.project-label {
+    color: #f36b2a;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    color: #20252c;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 span {
+    color: #f36b2a;
+}
+
+.section-heading > p:last-child {
+    color: #777777;
+    font-size: 14px;
+}
+
+.project-category {
+    margin-bottom: 65px;
+}
+
+.category-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.category-heading h3 {
+    font-size: 21px;
+    font-weight: 700;
+    color: #20252c;
+    margin: 0;
+}
+
+.category-heading h3 span {
+    color: #f36b2a;
+    font-size: 12px;
+    margin-right: 10px;
+}
+
+.category-heading > p {
+    color: #888888;
+    font-size: 11px;
+    margin: 0;
+}
+
+/* UI/UX project cards */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.project-card {
+    background: #ffffff;
+    border: 1px solid #e9e4dc;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.project-card:hover,
+.visual-project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(32, 37, 44, 0.08);
+}
+
+.project-card-wide {
+    grid-column: 1 / -1;
+}
+
+.project-images {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    padding: 18px;
+    background: #f2efe9;
+}
+
+.project-images img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background: #ffffff;
+}
+
+.project-image {
+    height: 220px;
+    padding: 14px;
+    background: #f2efe9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #ffffff;
+}
+
+.project-details {
+    padding: 22px;
+}
+
+.project-details h4,
+.visual-project-details h4 {
+    color: #20252c;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.project-details > p:not(.project-label) {
+    color: #777777;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-tags span {
+    padding: 6px 10px;
+    border: 1px solid #e9e4dc;
+    color: #555555;
+    font-size: 10px;
+}
+
+.project-view-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 18px;
+    padding-bottom: 5px;
+    color: #20252c;
+    font-size: 12px;
+    font-weight: 600;
+    border-bottom: 1px solid #f36b2a;
+    transition: 0.3s ease;
+}
+
+.project-view-link span {
+    color: #f36b2a;
+    font-size: 16px;
+}
+
+.project-view-link:hover {
+    color: #f36b2a;
+    text-decoration: none;
+    gap: 14px;
+}
+
+/* Visual design cards */
+
+.visual-design-category {
+    margin-bottom: 0;
+}
+
+.visual-project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.visual-project-card {
+    border: 1px solid #e9e4dc;
+    background: #ffffff;
+    transition: 0.3s ease;
+}
+
+.visual-project-image {
+    height: 260px;
+    padding: 14px;
+    background: #f2efe9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.visual-project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.visual-project-details {
+    padding: 18px 16px;
+}
+
+.visual-project-details h4 {
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+/* Responsive design */
+
+@media (max-width: 767px) {
+
+    .projects-section {
+        padding: 70px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .category-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .project-grid,
+    .visual-project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card-wide {
+        grid-column: auto;
+    }
+
+    .project-images {
+        grid-template-columns: 1fr;
+    }
+
+    .project-images img {
+        height: 200px;
+    }
+
+    .project-image {
+        height: 200px;
+    }
+
+    .visual-project-image {
+        height: 280px;
+    }
+}
+
+/* ===== PROJECT TYPOGRAPHY REFINEMENT ===== */
+
+.category-heading h3 {
+    font-size: 23px;
+}
+
+.project-details h4 {
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.project-details > p:not(.project-label) {
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.project-tags span {
+    font-size: 11px;
+    padding: 7px 11px;
+}
+
+.project-view-link {
+    font-size: 13px;
+}
+
+.visual-project-details h4 {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* ===== CONTACT SECTION ===== */
+
+.contact-section {
+    background: #f5f3ef;
+    padding: 100px 0 105px;
+}
+
+.contact-content {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact-eyebrow {
+    color: #f36b2a;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.contact-heading {
+    color: #20252c;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.contact-heading span {
+    color: #f36b2a;
+    display: block;
+}
+
+.contact-description {
+    max-width: 570px;
+    margin: 0 auto 35px;
+    color: #777777;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Email card */
+
+.contact-email-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 22px 25px;
+    background: #ffffff;
+    border: 1px solid #e8e2d9;
+    border-radius: 5px;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.contact-email-card:hover {
+    transform: translateY(-4px);
+    border-color: #f36b2a;
+    box-shadow: 0 12px 28px rgba(32, 37, 44, 0.07);
+    text-decoration: none;
+}
+
+.contact-email-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff0e8;
+    color: #f36b2a;
+    font-size: 20px;
+    border-radius: 4px;
+}
+
+.contact-email-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.contact-email-text span {
+    color: #888888;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.contact-email-text strong {
+    color: #20252c;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.contact-arrow {
+    margin-left: auto;
+    color: #f36b2a;
+    font-size: 23px;
+}
+
+/* Social links */
+
+.contact-socials {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.contact-socials a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #343a40;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.contact-socials a i {
+    color: #f36b2a;
+    font-size: 17px;
+}
+
+.contact-socials a span {
+    color: #f36b2a;
+}
+
+.contact-socials a:hover {
+    color: #f36b2a;
+    text-decoration: none;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 767px) {
+
+    .contact-section {
+        padding: 75px 18px;
+    }
+
+    .contact-heading {
+        font-size: 31px;
+    }
+
+    .contact-description {
+        font-size: 14px;
+    }
+
+    .contact-email-card {
+        padding: 17px;
+        gap: 12px;
+    }
+
+    .contact-email-text strong {
+        font-size: 13px;
+    }
+
+    .contact-socials {
+        gap: 20px;
+    }
+
+    .contact-socials a {
+        font-size: 13px;
+    }
+}
+
 </style>
 
 </head>
 
 <body>
 
-<!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark fixed-top">
-<div class="container">
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top ftco_navbar">
 
-<a class="navbar-brand" href="#home-section">Vaishnavi<span> D P</span></a>
+        <div class="container">
 
-<ul class="navbar-nav ml-auto">
-<li class="nav-item"><a href="#home-section" class="nav-link">Home</a></li>
-<li class="nav-item"><a href="#about-section" class="nav-link">About</a></li>
-<li class="nav-item"><a href="#skills-section" class="nav-link">Skills</a></li>
-<li class="nav-item"><a href="#projects-section" class="nav-link">Projects</a></li>
-<li class="nav-item"><a href="#contact-section" class="nav-link">Contact</a></li>
-</ul>
+            <a class="navbar-brand" href="#home-section">
+                Vaishnavi<span> D P</span>
+            </a>
 
-</div>
-</nav>
+            <ul class="navbar-nav ml-auto">
 
-<!-- HERO -->
+                <li class="nav-item">
+                    <a href="#home-section" class="nav-link">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#about-section" class="nav-link">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#skills-section" class="nav-link">Skills</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#projects-section" class="nav-link">Projects</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#contact-section" class="nav-link">Contact</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+
+<!-- HERO SECTION -->
 <section id="home-section" class="hero">
-<div class="container" style="padding-top:120px; padding-bottom:120px;">
-<div class="row justify-content-center text-center">
-<div class="col-md-8">
+    <div class="container hero-container">
+        <div class="row align-items-center">
 
-<h1 style="font-size:48px; font-weight:700;">
-Hi, I'm <span style="color:#ff6b00;">Vaishnavi</span>
-</h1>
+            <!-- LEFT: INTRODUCTION -->
+            <div class="col-lg-6 hero-left">
 
-<p style="margin-top:20px; font-size:18px;">
-UX/UI Designer passionate about solving real user problems through intuitive design.
-</p>
-<p style="margin-top:10px; font-size:16px; color:#555;">
-Available for UI/UX Internship Opportunities
-</p>
-<a href="#projects-section" class="btn btn-primary mt-3">
-View My Work
-</a>
-<div style="margin-top:15px;">
-  <a href="https://www.linkedin.com/in/vaishnavi-d-p-8b2005330/" target="_blank">
-    <i class="fa fa-linkedin"></i> LinkedIn
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.behance.net/vaishnavidp1" target="_blank">
-    <i class="fa fa-behance"></i> Behance
-  </a>
-</div>
+                <div class="hero-label">
+                    <span class="hero-label-line"></span>
+                    UI/UX DESIGNER & CREATIVE THINKER
+                </div>
 
-</div>
-</div>
-</div>
+                <h1 class="hero-heading">
+                    Designing<br>
+                    experiences<br>
+                    that <span>matter.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Hi, I'm Vaishnavi. I create thoughtful,
+                    intuitive and meaningful digital experiences
+                    by combining creativity with user-centered design.
+                </p>
+
+                <div class="hero-status">
+                    <span class="status-dot"></span>
+                    Available for UI/UX internships & freelance work
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#projects-section" class="hero-primary-btn">
+                        Explore My Work <span>↗</span>
+                    </a>
+
+                    <a href="mailto:vaishnavidp29@gmail.com"
+                       class="hero-outline-btn">
+                        Let's Connect
+                    </a>
+                </div>
+
+                <div class="hero-socials">
+                    <a href="https://www.linkedin.com/in/vaishnavi-d-p-8b2005330/"
+                       target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+
+                    <a href="https://www.behance.net/vaishnavidp1"
+                       target="_blank" rel="noopener noreferrer">Behance ↗</a>
+
+                    <a href="https://github.com/VAISHNAVI29-CREATER"
+                       target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+
+            </div>
+
+            <!-- RIGHT: DESIGN VISUAL -->
+            <div class="col-lg-6 hero-right">
+
+                <div class="design-artboard">
+
+                    <div class="artboard-top">
+                        <span>MY CREATIVE SPACE</span>
+                        <span>01 / 04</span>
+                    </div>
+
+                    <div class="artboard-main">
+                        <div class="artboard-circle"></div>
+
+                        <div class="artboard-caption">
+                            <span>THINK</span>
+                            <span>DESIGN</span>
+                            <span>CREATE</span>
+                        </div>
+
+                        <div class="artboard-card">
+                            <div class="mini-card-top">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="mini-card-content">
+                                <div class="mini-line long"></div>
+                                <div class="mini-line medium"></div>
+                                <div class="mini-image"></div>
+                                <div class="mini-line short"></div>
+                            </div>
+                        </div>
+
+                        <div class="artboard-sticker">
+                            <span>✳</span>
+                            <small>USER FIRST<br>ALWAYS</small>
+                        </div>
+                    </div>
+
+                    <div class="artboard-bottom">
+                        <span>RESEARCH · WIREFRAME · PROTOTYPE</span>
+                        <span>DESIGNED WITH INTENT.</span>
+                    </div>
+
+                </div>
+
+                <div class="floating-note">
+                    <span>✦</span>
+                    Turning ideas into experiences
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <div class="hero-index">PORTFOLIO — 2026</div>
 </section>
 
-<!-- ABOUT -->
-<section class="ftco-section" id="about-section">
-<div class="container text-center">
+     
+<!-- ABOUT SECTION -->
+<section class="ftco-section about-section" id="about-section">
+    <div class="container">
 
-<h2>About Me</h2>
+        <div class="about-heading">
+            <span class="section-eyebrow">GET TO KNOW ME</span>
+            <h2>A little about <span>me.</span></h2>
+            <p>
+                The person behind the pixels, ideas and experiences.
+            </p>
+        </div>
 
-<p class="mt-4">
-I am a UX/UI design student passionate about improving user experiences.
-I enjoy understanding user behavior and designing simple interfaces using Figma.
-</p>
+        <div class="row align-items-center about-content">
 
-<ul style="list-style:none; padding:0;">
-<li><strong>Name:</strong> Vaishnavi DP</li>
-<li><strong>Email:</strong> vaishnavidp29@gmail.com</li>
-<li><strong>Role:</strong> UX/UI Designer</li>
-</ul>
+            <!-- LEFT: ABSTRACT VISUAL -->
+            <div class="col-lg-5">
+                <div class="about-visual">
 
-</div>
+                    <div class="about-visual-top">
+                        <span>DESIGN PHILOSOPHY</span>
+                        <span>01 — 03</span>
+                    </div>
+
+                    <div class="about-visual-main">
+                        <div class="about-orbit orbit-one"></div>
+                        <div class="about-orbit orbit-two"></div>
+
+                        <div class="about-center-shape">
+                            <span>V.</span>
+                        </div>
+
+                        <div class="about-floating-label label-top">
+                            USER FIRST
+                        </div>
+
+                        <div class="about-floating-label label-bottom">
+                            THINK · CREATE · IMPROVE
+                        </div>
+                    </div>
+
+                    <div class="about-visual-bottom">
+                        <span>CREATIVITY WITH PURPOSE</span>
+                        <span>© VAISHNAVI</span>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- RIGHT: INTRODUCTION -->
+            <div class="col-lg-7">
+                <div class="about-text">
+
+                    <span class="about-small-heading">
+                        HELLO, I'M VAISHNAVI
+                    </span>
+
+                    <h3>
+                        I enjoy turning ideas into
+                        <span>meaningful experiences.</span>
+                    </h3>
+
+                    <p>
+                        I'm an Information Technology student with a
+                        growing passion for UI/UX design. I enjoy
+                        understanding how people interact with digital
+                        products and finding ways to make those
+                        experiences simpler and more intuitive.
+                    </p>
+
+                    <p>
+                        My design process focuses on understanding
+                        user needs, exploring ideas through wireframes
+                        and bringing concepts to life with interactive
+                        prototypes.
+                    </p>
+
+                    <p>
+                        I'm continuously learning, experimenting with
+                        new ideas and improving my design skills
+                        through practical projects.
+                    </p>
+
+                    <div class="about-details">
+
+                        <div class="about-detail-item">
+                            <span class="detail-number">01</span>
+                            <div>
+                                <h5>My Approach</h5>
+                                <p>User-centered thinking and problem solving</p>
+                            </div>
+                        </div>
+
+                        <div class="about-detail-item">
+                            <span class="detail-number">02</span>
+                            <div>
+                                <h5>My Tools</h5>
+                                <p>Figma · Canva · Design Prototyping</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <a href="#projects-section" class="about-link">
+                        Explore my projects <span>↗</span>
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
 </section>
 
-<!-- SKILLS -->
-<section class="ftco-section bg-light" id="skills-section">
-<div class="container">
 
-<div class="row justify-content-center">
-<div class="col-md-12 text-center">
-<h2>My UX Skills</h2>
-<p>Skills I use to design user-friendly experiences</p>
-</div>
-</div>
 
-<div class="row text-center mt-5">
-<div class="col-md-4 skill-box"><h4>User Research</h4></div>
-<div class="col-md-4 skill-box"><h4>Wireframing</h4></div>
-<div class="col-md-4 skill-box"><h4>Prototyping</h4></div>
-<div class="col-md-4 skill-box"><h4>Usability Testing</h4></div>
-<div class="col-md-4 skill-box"><h4>Figma</h4></div>
-<div class="col-md-4 skill-box"><h4>UI Design</h4></div>
-</div>
+    
 
-</div>
+<!-- SKILLS SECTION -->
+<section class="ftco-section skills-section" id="skills-section">
+    <div class="container">
+
+        <div class="skills-heading">
+            <span class="section-eyebrow">MY CREATIVE TOOLKIT</span>
+            <h2>Designing with <span>purpose.</span></h2>
+            <p>A glimpse into how I think, design and bring ideas to life.</p>
+        </div>
+
+        <div class="row skills-grid">
+
+            <!-- UX DESIGN -->
+            <div class="col-lg-4 col-md-6">
+                <div class="design-skill-card">
+
+                    <div class="skill-visual ux-visual">
+                        <div class="ux-node node-one">USER</div>
+                        <div class="ux-connector"></div>
+                        <div class="ux-node node-two">NEED</div>
+                        <div class="ux-connector"></div>
+                        <div class="ux-node node-three">SOLUTION</div>
+                    </div>
+
+                    <span class="skill-category">01 / UNDERSTAND</span>
+                    <h3>UX Design</h3>
+                    <p>Putting people at the centre of every design decision.</p>
+
+                </div>
+            </div>
+
+            <!-- UI DESIGN -->
+            <div class="col-lg-4 col-md-6">
+                <div class="design-skill-card">
+
+                    <div class="skill-visual ui-visual">
+                        <div class="ui-window">
+                            <div class="ui-window-bar">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="ui-window-content">
+                                <div class="ui-heading-line"></div>
+                                <div class="ui-text-line"></div>
+                                <div class="ui-colour-row">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <div class="ui-button-shape"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <span class="skill-category">02 / VISUALIZE</span>
+                    <h3>UI Design</h3>
+                    <p>Creating clear, consistent and engaging interfaces.</p>
+
+                </div>
+            </div>
+
+            <!-- PROTOTYPING -->
+            <div class="col-lg-4 col-md-6">
+                <div class="design-skill-card">
+
+                    <div class="skill-visual prototype-visual">
+                        <div class="prototype-screen screen-back">
+                            <div></div><div></div><div></div>
+                        </div>
+                        <div class="prototype-screen screen-front">
+                            <div class="prototype-top"></div>
+                            <div class="prototype-block"></div>
+                            <div class="prototype-lines"></div>
+                            <div class="prototype-action"></div>
+                        </div>
+                        <span class="prototype-arrow">↗</span>
+                    </div>
+
+                    <span class="skill-category">03 / EXPLORE</span>
+                    <h3>Prototyping</h3>
+                    <p>Turning concepts into interactive experiences.</p>
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="skills-footer">
+            <span>DESIGN TOOLS</span>
+            <div class="tool-names">
+                <span>Figma</span>
+                <span>Canva</span>
+            </div>
+        </div>
+
+    </div>
 </section>
+
+
+
+      
 
 <!-- PROJECTS -->
-<section class="ftco-section" id="projects-section">
-<div class="container">
+<section id="projects-section" class="projects-section">
 
-<div class="row justify-content-center">
-<div class="col-md-12 text-center">
-<h2>My UI/UX Projects</h2>
-<p class="text-center mt-3">
-Selected projects demonstrating my UX process, problem-solving, and interface design skills.
-</p>
-</div>
-</div>
+    <div class="container">
 
-<div class="row mt-5 text-center">
+        <!-- Section Heading -->
+        <div class="section-heading">
+            <p class="section-eyebrow">A SELECTION OF MY WORK</p>
+            <h2>Things I've <span>designed.</span></h2>
+            <p>Exploring ideas, solving problems and creating meaningful digital experiences.</p>
+        </div>
 
-<!-- Instagram -->
+        <!-- UI/UX PROJECTS -->
+        <div class="project-category">
 
-<div class="col-md-6">
-  <div class="project-item">
+            <div class="category-heading">
+                <h3><span>01</span> UI/UX Projects</h3>
+                <p>Digital experiences & interface explorations</p>
+            </div>
 
-    <!-- Image -->
-    <div class="project-bg dark-bg" style="background-image: url('images/instagram-cover.png');"></div>
-    <!-- Content -->
-    <div class="project-content">
-      <h4>📱 Instagram UX Redesign</h4>
+            <div class="project-grid">
 
-      <p><strong>Problem:</strong> Users faced difficulty managing conversations due to cluttered messaging interface.</p>
+                <!-- KMRL -->
+                <article class="project-card project-card-wide">
 
-      <p><strong>Solution:</strong> Redesigned message hierarchy and prioritization to simplify navigation.</p>
+                    <div class="project-images">
+                        <img src="images/kmrl-login.png"
+                             alt="KMRL official login interface">
 
-      <p><strong>Impact:</strong> Improved clarity and reduced cognitive load for users.</p>
+                        <img src="images/kmrl-dashboard.png"
+                             alt="KMRL train induction dashboard">
+                    </div>
 
-      <a href="https://www.figma.com/proto/QtHj6gMM0mi46gb37oYA9S" target="_blank" class="btn btn-primary btn-sm">
-        View Case Study
-      </a>
+                    <div class="project-details">
+                        <p class="project-label">01 / UI DESIGN</p>
+                        <h4>KMRL Official Login & Dashboard</h4>
+                        <p>
+                            Designed a login experience and dashboard interface
+                            for train induction planning, focusing on clarity,
+                            accessibility and information hierarchy.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Dashboard UI</span>
+                            <span>Login Design</span>
+                            <span>Figma</span>
+                        </div>
+                    </div>
+
+                </article>
+
+                <!-- Instagram -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="images/instagram-cover.png"
+                             alt="Instagram messaging UX redesign case study">
+                    </div>
+
+                    <div class="project-details">
+                        <p class="project-label">02 / UX REDESIGN</p>
+                        <h4>Instagram UX Redesign</h4>
+                        <p>
+                            Improving the messaging experience through better
+                            information prioritization and reduced cognitive load.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>UX Design</span>
+                            <span>Mobile UI</span>
+                        </div>
+
+                        <a href="https://www.figma.com/proto/QtHj6gMM0mi46gb37oYA9S"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-view-link">
+                            View Project <span>↗</span>
+                        </a>
+                    </div>
+
+                </article>
+
+                <!-- Amazon -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="images/amazon-ui.png"
+                             alt="Amazon bottom navigation UX redesign">
+                    </div>
+
+                    <div class="project-details">
+                        <p class="project-label">03 / UX REDESIGN</p>
+                        <h4>Amazon Bottom Navigation</h4>
+                        <p>
+                            Reimagining mobile navigation to make frequently
+                            used features easier to discover and access.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Navigation</span>
+                            <span>Usability</span>
+                        </div>
+
+                        <a href="https://www.figma.com/proto/wqEt2FJgAvwUhDsgPeoiQs/Amazon-Navigation-%E2%80%93-Final-UI"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-view-link">
+                            View Project <span>↗</span>
+                        </a>
+                    </div>
+
+                </article>
+
+            </div>
+        </div>
+
+        <!-- VISUAL DESIGN PROJECTS -->
+        <div class="project-category visual-design-category">
+
+            <div class="category-heading">
+                <h3><span>02</span> Visual Design</h3>
+                <p>Creative explorations in visual communication</p>
+            </div>
+
+            <div class="visual-project-grid">
+
+                <!-- Book Cover -->
+                <article class="visual-project-card">
+
+                    <div class="visual-project-image">
+                        <img src="images/technology-book.png"
+                             alt="The Future of Technology book cover">
+                    </div>
+
+                    <div class="visual-project-details">
+                        <p class="project-label">EDITORIAL DESIGN</p>
+                        <h4>The Future of Technology</h4>
+                    </div>
+
+                </article>
+
+                <!-- Infographic -->
+                <article class="visual-project-card">
+
+                    <div class="visual-project-image">
+                        <img src="images/photosynthesis.png"
+                             alt="Photosynthesis educational infographic">
+                    </div>
+
+                    <div class="visual-project-details">
+                        <p class="project-label">INFORMATION DESIGN</p>
+                        <h4>Photosynthesis Infographic</h4>
+                    </div>
+
+                </article>
+
+                <!-- Poster -->
+                <article class="visual-project-card">
+
+                    <div class="visual-project-image">
+                        <img src="images/uiux-poster.png"
+                             alt="UI/UX Design Principles poster">
+                    </div>
+
+                    <div class="visual-project-details">
+                        <p class="project-label">GRAPHIC DESIGN</p>
+                        <h4>UI/UX Design Principles</h4>
+                    </div>
+
+                </article>
+
+            </div>
+        </div>
+
     </div>
-
-  </div>
-</div>
-
-<!-- Amazon -->
-
-<div class="col-md-6">
-  <div class="project-item">
-
-    <!-- Blurred Background Image -->
-    <div class="project-bg light-bg" style="background-image: url('images/amazon-ui.png');"></div>
-
-    <!-- Content -->
-    <div class="project-content">
-      <h4>🛒 Amazon Navigation UX Redesign</h4>
-
-      <p><strong>Problem:</strong> Users struggled to access frequently used features quickly.</p>
-
-      <p><strong>Solution:</strong> Reorganized bottom navigation based on high-frequency user actions.</p>
-
-      <p><strong>Impact:</strong> Enhanced usability and faster task completion.</p>
-
-      <a href="https://www.figma.com/proto/wqEt2FJgAvwUhDsgPeoiQs/Amazon-Navigation-%E2%80%93-Final-UI"
-         target="_blank"
-         class="btn btn-primary btn-sm">
-        View Case Study
-      </a>
-    </div>
-
-  </div>
-</div>
-</div>
-
-</div>
 </section>
 
-<!-- CONTACT -->
-<section class="ftco-section bg-light" id="contact-section">
-<div class="container text-center">
-<h2>Contact</h2>
-<p>If you'd like to collaborate, feel free to reach out.</p>
-<p><strong>Email:</strong> vaishnavidp29@gmail.com</p>
 
-<p>
-  <a href="https://www.linkedin.com/in/vaishnavi-d-p-8b2005330/" target="_blank">
-    <i class="fa fa-linkedin"></i> LinkedIn
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.behance.net/vaishnavidp1" target="_blank">
-    <i class="fa fa-behance"></i> Behance
-  </a>
-</p>
-</div>
+
+
+    
+<!-- CONTACT SECTION -->
+<section class="ftco-section contact-section" id="contact-section">
+
+    <div class="container">
+
+        <div class="contact-content">
+
+            <p class="contact-eyebrow">LET'S CONNECT</p>
+
+            <h2 class="contact-heading">
+                Let's create something
+                <span>meaningful together.</span>
+            </h2>
+
+            <p class="contact-description">
+                I'm open to UI/UX design internships, freelance projects
+                and creative collaborations. Have an idea? Let's talk.
+            </p>
+
+            <!-- Email Card -->
+            <a href="mailto:vaishnavidp29@gmail.com"
+               class="contact-email-card">
+
+                <div class="contact-email-icon">
+                    <i class="fa fa-envelope"></i>
+                </div>
+
+                <div class="contact-email-text">
+                    <span>EMAIL ME</span>
+                    <strong>vaishnavidp29@gmail.com</strong>
+                </div>
+
+                <span class="contact-arrow">↗</span>
+
+            </a>
+
+            <!-- Social Links -->
+            <div class="contact-socials">
+
+                <a href="https://www.linkedin.com/in/vaishnavi-d-p-8b2005330/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fa fa-linkedin"></i>
+                    LinkedIn <span>↗</span>
+                </a>
+
+                <a href="https://www.behance.net/vaishnavidp1"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fa fa-behance"></i>
+                    Behance <span>↗</span>
+                </a>
+
+                <a href="https://github.com/VAISHNAVI29-CREATER"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fa fa-github"></i>
+                    GitHub <span>↗</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 
-<!-- FOOTER -->
-<footer class="text-center p-4">
-<p>© 2026 Vaishnavi DP | UX/UI Portfolio</p>
-</footer>
 
-<script src="js/jquery.min.js"></script>
-<script src="js/bootstrap.min.js"></script>
 
-<!-- Scroll animation -->
-<script>
-const sections = document.querySelectorAll('.ftco-section');
+    <!-- FOOTER -->
+    <footer class="text-center p-4">
 
-window.addEventListener('scroll', () => {
-  sections.forEach(sec => {
-    const top = sec.getBoundingClientRect().top;
-    if (top < window.innerHeight * 0.85) {
-      sec.style.opacity = 1;
-      sec.style.transform = "translateY(0)";
-    }
-  });
-});
-</script>
+        <p>© 2026 Vaishnavi DP | UX/UI Portfolio</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+
+    <!-- Scroll Animation -->
+    <script>
+
+        const sections = document.querySelectorAll('.ftco-section');
+
+        function revealSections() {
+
+            sections.forEach(sec => {
+
+                const top = sec.getBoundingClientRect().top;
+
+                if (top < window.innerHeight * 0.85) {
+
+                    sec.style.opacity = 1;
+                    sec.style.transform = "translateY(0)";
+
+                }
+
+            });
+
+        }
+
+        window.addEventListener('scroll', revealSections);
+
+        window.addEventListener('load', revealSections);
+
+    </script>
 
 </body>
+
 </html>
+ 
