@@ -2175,16 +2175,26 @@ footer p {
     }
 
     .project-images img {
-        height: 200px;
-    }
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    background: #ffffff;
+}
 
     .project-image {
         height: 200px;
     }
 
     .visual-project-image {
-        height: 280px;
-    }
+    height: 320px;
+    padding: 12px;
+}
+
+.visual-project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
 }
 
 /* ===== PROJECT TYPOGRAPHY REFINEMENT ===== */
@@ -2389,6 +2399,34 @@ footer p {
     }
 }
 
+/* MOBILE NAVIGATION */
+@media (max-width: 991px) {
+
+    .ftco_navbar .navbar-collapse {
+        background: #20252C;
+        padding: 12px 0 16px;
+    }
+
+    .ftco_navbar .navbar-nav {
+        margin-left: 0 !important;
+    }
+
+    .ftco_navbar .navbar-nav .nav-link {
+        padding: 12px 15px !important;
+    }
+
+    .ftco_navbar .navbar-toggler {
+        border: 1px solid rgba(255,255,255,0.5);
+        padding: 6px 10px;
+    }
+
+    .ftco_navbar .navbar-toggler:focus {
+        outline: 2px solid #F36B2A;
+        outline-offset: 3px;
+    }
+}
+
+
 </style>
 
 </head>
@@ -2396,13 +2434,26 @@ footer p {
 <body>
 
     <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top ftco_navbar">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top ftco_navbar">
 
-        <div class="container">
+    <div class="container">
 
-            <a class="navbar-brand" href="#home-section">
-                Vaishnavi<span> D P</span>
-            </a>
+        <a class="navbar-brand" href="#home-section">
+            Vaishnavi<span> D P</span>
+        </a>
+
+        <!-- Mobile hamburger button -->
+        <button class="navbar-toggler" type="button"
+                data-toggle="collapse"
+                data-target="#portfolioNavbar"
+                aria-controls="portfolioNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation links -->
+        <div class="collapse navbar-collapse" id="portfolioNavbar">
 
             <ul class="navbar-nav ml-auto">
 
@@ -2430,8 +2481,9 @@ footer p {
 
         </div>
 
-    </nav>
+    </div>
 
+</nav>
 
 <!-- HERO SECTION -->
 <section id="home-section" class="hero">
@@ -3055,6 +3107,10 @@ footer p {
         window.addEventListener('scroll', revealSections);
 
         window.addEventListener('load', revealSections);
+        // Close mobile navbar after clicking a link
+$('.navbar-nav .nav-link').on('click', function () {
+    $('.navbar-collapse').collapse('hide');
+});
 
     </script>
 
